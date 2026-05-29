@@ -1,0 +1,14 @@
+# Archivos generados por Google Drive
+desktop.ini
+
+# Archivos del SO
+.DS_Store
+Thumbs.db
+
+# Archivos de compilación de Android
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
